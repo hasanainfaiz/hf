@@ -1,0 +1,6 @@
+{
+  "name": "Toyota Levin CarLife+ Emulator",
+  "description": "Interactive Android Auto and Baidu CarLife+ dual-view emulator for Toyota Levin. Mimics USB/Bluetooth connection casting, touching maps, in-app music, YouTube search, call/SMS log syncing, and notifications.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
